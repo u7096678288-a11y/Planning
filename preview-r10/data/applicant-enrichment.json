@@ -689,7 +689,7 @@
     "attemptedThisRun": 0,
     "namesFoundThisRun": 0,
     "reportsCheckedTotal": 684,
-    "updatedAt": "2026-11-29T13:34:41.362164+00:00"
+    "updatedAt": "2026-11-30T15:46:53.792882+00:00"
   },
   "checked": {
     "acp|324019": "2026-10-08",
@@ -1141,7 +1141,7 @@
     "pagesCheckedTotal": 254,
     "pagesWithFormLinks": 0,
     "pdfsInspectedThisRun": 0,
-    "updatedAt": "2026-11-29T13:34:41.573138+00:00"
+    "updatedAt": "2026-11-30T15:46:54.031343+00:00"
   },
   "cursor": {
     "acp": 0,
@@ -1940,6 +1940,17 @@
     "planning|donegalcountycouncil|1851514": "2026-10-08",
     "planning|donegalcountycouncil|2350689": "2026-10-08",
     "planning|donegalcountycouncil|2661208": "2026-10-08",
+    "planning|dublincitycouncil|305422": "2026-11-30",
+    "planning|dublincitycouncil|306023": "2026-11-30",
+    "planning|dublincitycouncil|320919": "2026-11-30",
+    "planning|dublincitycouncil|322820": "2026-11-30",
+    "planning|dublincitycouncil|350219": "2026-11-30",
+    "planning|dublincitycouncil|443623": "2026-11-30",
+    "planning|dublincitycouncil|dsdz246419": "2026-11-30",
+    "planning|dublincitycouncil|dsdz414624": "2026-11-30",
+    "planning|dublincitycouncil|pwsdz370024": "2026-11-30",
+    "planning|dublincitycouncil|web263924": "2026-11-30",
+    "planning|dublincitycouncil|web559025": "2026-11-30",
     "planning|galwaycitycouncil|1825": "2026-10-08",
     "planning|galwaycitycouncil|2460270": "2026-10-08",
     "planning|galwaycitycouncil|2560148": "2026-10-08",
@@ -7419,5 +7430,5 @@
     "newApplicants": 23,
     "sourcePagesInspected": 33
   },
-  "updatedAt": "2026-11-29T13:35:02.581760+00:00"
+  "updatedAt": "2026-11-30T15:47:30.186915+00:00"
 }
