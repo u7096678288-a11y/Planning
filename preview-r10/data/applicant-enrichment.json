@@ -689,7 +689,7 @@
     "attemptedThisRun": 0,
     "namesFoundThisRun": 0,
     "reportsCheckedTotal": 684,
-    "updatedAt": "2026-11-30T15:46:53.792882+00:00"
+    "updatedAt": "2026-12-01T22:52:13.636197+00:00"
   },
   "checked": {
     "acp|324019": "2026-10-08",
@@ -1141,7 +1141,7 @@
     "pagesCheckedTotal": 254,
     "pagesWithFormLinks": 0,
     "pdfsInspectedThisRun": 0,
-    "updatedAt": "2026-11-30T15:46:54.031343+00:00"
+    "updatedAt": "2026-12-01T22:52:13.979622+00:00"
   },
   "cursor": {
     "acp": 0,
@@ -2038,6 +2038,7 @@
     "planning|louthcountycouncil|2364": "2026-10-08",
     "planning|louthcountycouncil|2560319": "2026-10-08",
     "planning|louthcountycouncil|2660742": "2026-11-12",
+    "planning|louthcountycouncil|2660803": "2026-12-01",
     "planning|mayocountycouncil|19755": "2026-10-08",
     "planning|meathcountycouncil|22638": "2026-10-08",
     "planning|meathcountycouncil|22924": "2026-10-08",
@@ -6947,6 +6948,14 @@
       "planningReference": "",
       "verifiedAt": "2026-11-12"
     },
+    "planning|louthcountycouncil|2660803": {
+      "applicant": "Lagan Homes Boyne Limited",
+      "applicantEvidence": "Explicit applicant name on linked official council application",
+      "applicantSource": "http://www.eplanning.ie/LouthCC/AppFileRefDetails/2660803/0",
+      "planningAuthority": "Louth County Council",
+      "planningReference": "",
+      "verifiedAt": "2026-12-01"
+    },
     "planning|mayocountycouncil|19755": {
       "applicant": "NEIL MCGURRIN & CIARA FLATLEY",
       "applicantEvidence": "Explicit applicant name on linked official council application",
@@ -7430,5 +7439,5 @@
     "newApplicants": 23,
     "sourcePagesInspected": 33
   },
-  "updatedAt": "2026-11-30T15:47:30.186915+00:00"
+  "updatedAt": "2026-12-01T22:52:39.327505+00:00"
 }
