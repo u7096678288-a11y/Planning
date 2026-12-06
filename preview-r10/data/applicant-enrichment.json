@@ -680,16 +680,17 @@
     "acp|324793": "2026-11-28",
     "acp|324798": "2026-11-28",
     "acp|324800": "2026-11-28",
+    "acp|324824": "2026-12-06",
     "acp|500965": "2026-10-20",
     "acp|500992": "2026-10-20",
     "acp|501338": "2026-10-20",
     "acp|501826": "2026-10-20"
   },
   "acpReportStats": {
-    "attemptedThisRun": 0,
+    "attemptedThisRun": 1,
     "namesFoundThisRun": 0,
-    "reportsCheckedTotal": 684,
-    "updatedAt": "2026-12-05T13:30:10.311280+00:00"
+    "reportsCheckedTotal": 685,
+    "updatedAt": "2026-12-06T13:43:18.105826+00:00"
   },
   "checked": {
     "acp|324019": "2026-10-08",
@@ -1141,7 +1142,7 @@
     "pagesCheckedTotal": 254,
     "pagesWithFormLinks": 0,
     "pdfsInspectedThisRun": 0,
-    "updatedAt": "2026-12-05T13:30:10.544149+00:00"
+    "updatedAt": "2026-12-06T13:43:18.437381+00:00"
   },
   "cursor": {
     "acp": 0,
@@ -7440,5 +7441,5 @@
     "newApplicants": 23,
     "sourcePagesInspected": 33
   },
-  "updatedAt": "2026-12-05T13:30:36.788669+00:00"
+  "updatedAt": "2026-12-06T13:43:40.302056+00:00"
 }
