@@ -690,7 +690,7 @@
     "attemptedThisRun": 0,
     "namesFoundThisRun": 0,
     "reportsCheckedTotal": 685,
-    "updatedAt": "2026-12-08T15:42:03.515884+00:00"
+    "updatedAt": "2026-12-09T18:03:49.865408+00:00"
   },
   "checked": {
     "acp|324019": "2026-10-08",
@@ -911,6 +911,41 @@
     "planning|corkcitycouncil|2544048": "2026-12-07",
     "planning|corkcitycouncil|2544140": "2026-12-07",
     "planning|corkcitycouncil|2544222": "2026-12-07",
+    "planning|fingalcountycouncil|fw23a0013": "2026-12-09",
+    "planning|fingalcountycouncil|fw26a0454e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0002s3": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0006s3": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0017s3": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0018s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0019s3": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0021s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0024s3": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0025s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0034s3": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0035s3": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0039s3": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0043s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0046s3": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0047s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0048s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0050s3": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0051s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0052s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0053s3": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0055s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0056s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0057s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0058s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0059s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0066s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0067s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0068s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0069s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0074s3": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0075s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0078s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0081s3e": "2026-12-09",
+    "planning|fingalcountycouncil|lrd0107s3e": "2026-12-09",
     "planning|louthcountycouncil|20176": "2026-11-09",
     "planning|louthcountycouncil|2360053": "2026-11-08",
     "planning|southdublincountycouncil|lrd22a0001": "2026-12-08",
@@ -1138,11 +1173,11 @@
   "councilFormStats": {
     "applicantsVerifiedThisRun": 0,
     "note": "Only publicly linked PDF application forms; image-only documents need manual review.",
-    "pagesCheckedThisRun": 34,
-    "pagesCheckedTotal": 254,
+    "pagesCheckedThisRun": 35,
+    "pagesCheckedTotal": 289,
     "pagesWithFormLinks": 0,
     "pdfsInspectedThisRun": 0,
-    "updatedAt": "2026-12-08T15:43:08.730761+00:00"
+    "updatedAt": "2026-12-09T18:03:50.601001+00:00"
   },
   "cursor": {
     "acp": 0,
@@ -7526,5 +7561,5 @@
     "newApplicants": 23,
     "sourcePagesInspected": 33
   },
-  "updatedAt": "2026-12-08T15:43:37.022294+00:00"
+  "updatedAt": "2026-12-09T18:04:12.039350+00:00"
 }
