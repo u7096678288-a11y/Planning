@@ -690,7 +690,7 @@
     "attemptedThisRun": 0,
     "namesFoundThisRun": 0,
     "reportsCheckedTotal": 685,
-    "updatedAt": "2026-12-16T00:32:35.056025+00:00"
+    "updatedAt": "2026-12-16T15:29:26.551368+00:00"
   },
   "checked": {
     "acp|324019": "2026-10-08",
@@ -1012,22 +1012,22 @@
     "planning|southdublincountycouncil|lrd26a0005w": "2026-12-07",
     "planning|southdublincountycouncil|lrd26a0006w": "2026-12-13",
     "planning|southdublincountycouncil|lrd26a0007w": "2026-11-27",
-    "planning|southdublincountycouncil|s01a0114": "2026-11-14",
-    "planning|southdublincountycouncil|s01a0186": "2026-11-14",
-    "planning|southdublincountycouncil|s01a0242": "2026-11-14",
-    "planning|southdublincountycouncil|s01a0262": "2026-11-14",
-    "planning|southdublincountycouncil|s01a0664": "2026-11-14",
-    "planning|southdublincountycouncil|s01a0706": "2026-11-14",
-    "planning|southdublincountycouncil|s02a0044": "2026-11-14",
-    "planning|southdublincountycouncil|sd02a0275": "2026-11-14",
-    "planning|southdublincountycouncil|sd02a0288": "2026-11-14",
-    "planning|southdublincountycouncil|sd02a0296": "2026-11-14",
-    "planning|southdublincountycouncil|sd02a0394": "2026-11-13",
-    "planning|southdublincountycouncil|sd02a0427": "2026-11-13",
-    "planning|southdublincountycouncil|sd02a0549": "2026-11-13",
-    "planning|southdublincountycouncil|sd03a0002": "2026-11-13",
-    "planning|southdublincountycouncil|sd03a0276": "2026-11-13",
-    "planning|southdublincountycouncil|sd03a0320": "2026-11-13",
+    "planning|southdublincountycouncil|s01a0114": "2026-12-16",
+    "planning|southdublincountycouncil|s01a0186": "2026-12-16",
+    "planning|southdublincountycouncil|s01a0242": "2026-12-16",
+    "planning|southdublincountycouncil|s01a0262": "2026-12-16",
+    "planning|southdublincountycouncil|s01a0664": "2026-12-16",
+    "planning|southdublincountycouncil|s01a0706": "2026-12-16",
+    "planning|southdublincountycouncil|s02a0044": "2026-12-16",
+    "planning|southdublincountycouncil|sd02a0275": "2026-12-16",
+    "planning|southdublincountycouncil|sd02a0288": "2026-12-16",
+    "planning|southdublincountycouncil|sd02a0296": "2026-12-16",
+    "planning|southdublincountycouncil|sd02a0394": "2026-12-16",
+    "planning|southdublincountycouncil|sd02a0427": "2026-12-16",
+    "planning|southdublincountycouncil|sd02a0549": "2026-12-16",
+    "planning|southdublincountycouncil|sd03a0002": "2026-12-16",
+    "planning|southdublincountycouncil|sd03a0276": "2026-12-16",
+    "planning|southdublincountycouncil|sd03a0320": "2026-12-16",
     "planning|southdublincountycouncil|sd03a0323": "2026-12-16",
     "planning|southdublincountycouncil|sd03a0421": "2026-12-16",
     "planning|southdublincountycouncil|sd03a0433": "2026-12-16",
@@ -1214,11 +1214,11 @@
   "councilFormStats": {
     "applicantsVerifiedThisRun": 0,
     "note": "Only publicly linked PDF application forms; image-only documents need manual review.",
-    "pagesCheckedThisRun": 35,
+    "pagesCheckedThisRun": 16,
     "pagesCheckedTotal": 330,
     "pagesWithFormLinks": 0,
     "pdfsInspectedThisRun": 0,
-    "updatedAt": "2026-12-16T00:32:38.325588+00:00"
+    "updatedAt": "2026-12-16T15:29:27.032988+00:00"
   },
   "cursor": {
     "acp": 0,
@@ -7602,5 +7602,5 @@
     "newApplicants": 23,
     "sourcePagesInspected": 33
   },
-  "updatedAt": "2026-12-16T00:33:01.823618+00:00"
+  "updatedAt": "2026-12-16T15:29:51.707418+00:00"
 }
