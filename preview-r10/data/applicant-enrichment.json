@@ -691,7 +691,7 @@
     "attemptedThisRun": 0,
     "namesFoundThisRun": 0,
     "reportsCheckedTotal": 686,
-    "updatedAt": "2026-12-22T11:49:22.899896+00:00"
+    "updatedAt": "2026-12-23T11:39:28.021984+00:00"
   },
   "checked": {
     "acp|324019": "2026-10-08",
@@ -988,6 +988,7 @@
     "planning|fingalcountycouncil|shdw00521": "2026-12-10",
     "planning|fingalcountycouncil|shdw00720": "2026-12-11",
     "planning|fingalcountycouncil|shdw01119": "2026-12-12",
+    "planning|kildarecountycouncil|2660878": "2026-12-23",
     "planning|louthcountycouncil|20176": "2026-12-11",
     "planning|louthcountycouncil|2360053": "2026-11-08",
     "planning|southdublincountycouncil|lrd22a0001": "2026-12-08",
@@ -1210,16 +1211,17 @@
     "planning|wexfordcountycouncil|20221652": "2026-12-08",
     "planning|wexfordcountycouncil|20221690": "2026-12-08",
     "planning|wexfordcountycouncil|20241279": "2026-12-07",
-    "planning|wexfordcountycouncil|20241358": "2026-12-07"
+    "planning|wexfordcountycouncil|20241358": "2026-12-07",
+    "planning|wexfordcountycouncil|20261369": "2026-12-23"
   },
   "councilFormStats": {
     "applicantsVerifiedThisRun": 0,
     "note": "Only publicly linked PDF application forms; image-only documents need manual review.",
-    "pagesCheckedThisRun": 0,
-    "pagesCheckedTotal": 330,
+    "pagesCheckedThisRun": 2,
+    "pagesCheckedTotal": 332,
     "pagesWithFormLinks": 0,
     "pdfsInspectedThisRun": 0,
-    "updatedAt": "2026-12-22T11:49:23.199831+00:00"
+    "updatedAt": "2026-12-23T11:39:38.228442+00:00"
   },
   "cursor": {
     "acp": 0,
@@ -7606,5 +7608,5 @@
     "newApplicants": 23,
     "sourcePagesInspected": 33
   },
-  "updatedAt": "2026-12-22T11:49:56.774927+00:00"
+  "updatedAt": "2026-12-23T11:40:01.942783+00:00"
 }
