@@ -691,7 +691,7 @@
     "attemptedThisRun": 0,
     "namesFoundThisRun": 0,
     "reportsCheckedTotal": 686,
-    "updatedAt": "2026-12-24T11:43:22.672367+00:00"
+    "updatedAt": "2026-12-25T11:39:34.440694+00:00"
   },
   "checked": {
     "acp|324019": "2026-10-08",
@@ -1221,7 +1221,7 @@
     "pagesCheckedTotal": 332,
     "pagesWithFormLinks": 0,
     "pdfsInspectedThisRun": 0,
-    "updatedAt": "2026-12-24T11:43:23.033119+00:00"
+    "updatedAt": "2026-12-25T11:39:34.715774+00:00"
   },
   "cursor": {
     "acp": 0,
@@ -7608,5 +7608,5 @@
     "newApplicants": 23,
     "sourcePagesInspected": 33
   },
-  "updatedAt": "2026-12-24T11:43:49.436799+00:00"
+  "updatedAt": "2026-12-25T11:39:56.219133+00:00"
 }
