@@ -691,7 +691,7 @@
     "attemptedThisRun": 0,
     "namesFoundThisRun": 0,
     "reportsCheckedTotal": 686,
-    "updatedAt": "2026-12-27T11:16:47.285129+00:00"
+    "updatedAt": "2026-12-28T13:26:05.549366+00:00"
   },
   "checked": {
     "acp|324019": "2026-10-08",
@@ -1217,11 +1217,11 @@
   "councilFormStats": {
     "applicantsVerifiedThisRun": 0,
     "note": "Only publicly linked PDF application forms; image-only documents need manual review.",
-    "pagesCheckedThisRun": 2,
+    "pagesCheckedThisRun": 0,
     "pagesCheckedTotal": 332,
     "pagesWithFormLinks": 0,
     "pdfsInspectedThisRun": 0,
-    "updatedAt": "2026-12-27T11:16:47.653173+00:00"
+    "updatedAt": "2026-12-28T13:26:05.844624+00:00"
   },
   "cursor": {
     "acp": 0,
@@ -7608,5 +7608,5 @@
     "newApplicants": 23,
     "sourcePagesInspected": 33
   },
-  "updatedAt": "2026-12-27T11:17:10.765083+00:00"
+  "updatedAt": "2026-12-28T13:26:33.885524+00:00"
 }
